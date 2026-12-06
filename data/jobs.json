@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-30 08:04",
+ "collected_at": "2026-12-07 08:04",
  "source": "alio-site",
  "targets": {
   "C0221": "한국수자원공사",
@@ -69,90 +69,6 @@
  "jobs": [
   {
    "src": "cleaneye",
-   "id": "ce-2026-2009000017-000012",
-   "code": "",
-   "inst": "양산시시설관리공단",
-   "title": "직원(일반직/행정, 기계, 전기, 환경, 체육) 공개채용 공고",
-   "hire": "정규직",
-   "se": "신입",
-   "ncs": "",
-   "region": "경남",
-   "edu": "",
-   "nope": null,
-   "local": true,
-   "beg": "2026-11-23",
-   "end": "2026-11-30",
-   "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?empyear=2026&ypEntId=2009000017&entSeq=000012",
-   "src_url": "",
-   "target": false,
-   "first_seen": "2026-11-23",
-   "new": true
-  },
-  {
-   "src": "alio",
-   "id": "alio-307149",
-   "sn": 307149,
-   "code": "C0066",
-   "inst": "한국동서발전",
-   "title": "한국동서발전(주) 2027년 상반기 신입직원(대졸수준(일반/보훈) 및 고졸) 선발",
-   "hire": "정규직",
-   "se": "신입",
-   "ncs": "경영.회계.사무,건설,기계,화학,전기.전자,환경.에너지.안전",
-   "region": "울산,경기,강원,충북,충남,전남광주,제주",
-   "edu": "학력무관,고졸",
-   "nope": 101,
-   "beg": "2026-11-17",
-   "end": "2026-12-01",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307149",
-   "src_url": "https://ewp.saramin.co.kr",
-   "target": true,
-   "first_seen": "2026-11-23",
-   "new": true
-  },
-  {
-   "src": "alio",
-   "id": "alio-307285",
-   "sn": 307285,
-   "code": "C0221",
-   "inst": "한국수자원공사",
-   "title": "[한국수자원공사] 2026년 하반기 AI 체험형 인턴 채용 공고",
-   "hire": "청년인턴(체험형)",
-   "se": "신입",
-   "ncs": "사업관리,경영.회계.사무,법률.경찰.소방.교도.국방,건설,기계,화학,전기.전자,정보통신,환경.에너지.안전",
-   "region": "대구,인천,대전,울산,경기,강원,충북,충남,전북,전남광주,경북,경남,제주",
-   "edu": "학력무관",
-   "nope": 150,
-   "beg": "2026-11-20",
-   "end": "2026-12-04",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307285",
-   "src_url": "https://www.kwater.or.kr",
-   "target": true,
-   "first_seen": "2026-11-23",
-   "new": true
-  },
-  {
-   "src": "cleaneye",
-   "id": "ce-2026-2009000002-000023",
-   "code": "",
-   "inst": "양평공사",
-   "title": "2026년 제4회 정규직(환경사업본부) 공개채용 공고",
-   "hire": "정규직",
-   "se": "신입",
-   "ncs": "",
-   "region": "경기",
-   "edu": "",
-   "nope": null,
-   "local": false,
-   "beg": "2026-11-26",
-   "end": "2026-12-06",
-   "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?empyear=2026&ypEntId=2009000002&entSeq=000023",
-   "src_url": "",
-   "target": false,
-   "first_seen": "2026-11-30",
-   "new": true
-  },
-  {
-   "src": "cleaneye",
    "id": "ce-2026-2020000003-000030",
    "code": "",
    "inst": "파주도시공사",
@@ -191,6 +107,27 @@
    "src_url": "https://www.khnp.co.kr/recruit",
    "target": true,
    "first_seen": "2026-11-23",
+   "new": false
+  },
+  {
+   "src": "alio",
+   "id": "alio-307595",
+   "sn": 307595,
+   "code": "C0620",
+   "inst": "한국상하수도협회",
+   "title": "2026년 한국상하수도협회 제3차 신규직원(정규직) 채용공고",
+   "hire": "정규직",
+   "se": "신입",
+   "ncs": "건설,정보통신,환경.에너지.안전",
+   "region": "서울",
+   "edu": "학력무관",
+   "nope": 3,
+   "beg": "2026-11-30",
+   "end": "2026-12-15",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307595",
+   "src_url": "https://kwwa.recruiter.co.kr/ ",
+   "target": false,
+   "first_seen": "2026-12-07",
    "new": true
   },
   {
@@ -216,9 +153,7 @@
   }
  ],
  "new": [
-  "ce-2026-2009000002-000023",
-  "ce-2026-2020000003-000030",
-  "ce-2026-B000022-000036"
+  "alio-307595"
  ],
  "seen": {
   "alio-305987": "2026-10-28",
@@ -237,7 +172,8 @@
   "alio-307284": "2026-11-23",
   "ce-2026-2009000002-000023": "2026-11-30",
   "ce-2026-2020000003-000030": "2026-11-30",
-  "ce-2026-B000022-000036": "2026-11-30"
+  "ce-2026-B000022-000036": "2026-11-30",
+  "alio-307595": "2026-12-07"
  },
  "compete": {
   "C0042": {
