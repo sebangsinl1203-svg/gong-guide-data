@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-14 08:15",
+ "collected_at": "2026-12-21 08:04",
  "source": "alio-site",
  "targets": {
   "C0221": "한국수자원공사",
@@ -69,23 +69,44 @@
  "jobs": [
   {
    "src": "alio",
-   "id": "alio-307595",
-   "sn": 307595,
-   "code": "C0620",
-   "inst": "한국상하수도협회",
-   "title": "2026년 한국상하수도협회 제3차 신규직원(정규직) 채용공고",
-   "hire": "정규직",
-   "se": "신입",
-   "ncs": "건설,정보통신,환경.에너지.안전",
-   "region": "서울",
+   "id": "alio-308056",
+   "sn": 308056,
+   "code": "C0221",
+   "inst": "한국수자원공사",
+   "title": "[한국수자원공사] 시화조력관리단 실무직(기술관리_설비운영) 채용 공고",
+   "hire": "무기계약직",
+   "se": "신입+경력",
+   "ncs": "기계,전기.전자",
+   "region": "경기",
    "edu": "학력무관",
-   "nope": 3,
-   "beg": "2026-11-30",
-   "end": "2026-12-15",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307595",
-   "src_url": "https://kwwa.recruiter.co.kr/ ",
+   "nope": 4,
+   "beg": "2026-12-14",
+   "end": "2026-12-28",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308056",
+   "src_url": "https://k-water.recruiter.co.kr",
+   "target": true,
+   "first_seen": "2026-12-21",
+   "new": true
+  },
+  {
+   "src": "cleaneye",
+   "id": "ce-2026-B000553-000480",
+   "code": "",
+   "inst": "경기도의료원",
+   "title": "경기도의료원 포천병원 환경기사(정규직) 채용 공고",
+   "hire": "정규직",
+   "se": "신입+경력",
+   "ncs": "",
+   "region": "경기",
+   "edu": "",
+   "nope": null,
+   "local": false,
+   "beg": "2026-12-18",
+   "end": "2026-12-28",
+   "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?empyear=2026&ypEntId=B000553&entSeq=000480",
+   "src_url": "",
    "target": false,
-   "first_seen": "2026-12-07",
+   "first_seen": "2026-12-21",
    "new": true
   },
   {
@@ -110,7 +131,10 @@
    "new": false
   }
  ],
- "new": [],
+ "new": [
+  "alio-308056",
+  "ce-2026-B000553-000480"
+ ],
  "seen": {
   "alio-305987": "2026-10-28",
   "ce-2026-2007100364-000064": "2026-10-28",
@@ -129,7 +153,9 @@
   "ce-2026-2009000002-000023": "2026-11-30",
   "ce-2026-2020000003-000030": "2026-11-30",
   "ce-2026-B000022-000036": "2026-11-30",
-  "alio-307595": "2026-12-07"
+  "alio-307595": "2026-12-07",
+  "alio-308056": "2026-12-21",
+  "ce-2026-B000553-000480": "2026-12-21"
  },
  "compete": {
   "C0042": {
